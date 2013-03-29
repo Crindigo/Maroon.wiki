@@ -1,0 +1,25 @@
+This document explains some item and inventory systems that I hope to put in play.
+
+## Randomized Items
+
+One issue that Sean kept bringing up was randomized items, or at least random properties on base items. A popular way used by other games is to have affixes, like "Greatsword" becoming "Flaming Greatsword of Poison" which is fire-elemental and can inflict the poison status. Affix tiers may also come into play - what about higher levels of the "of Poison" affix that increase the chance of causing its effect? Generation options will likely be available for quests, chests, and mob drops. Stores are another matter, since this is not a single player game we can't have supplies constantly randomizing whenever someone opens the shop interface. It might be possible with some trickery, but I see it being ugly and confusing to follow.
+
+## Item Sets
+
+Another thing is having equipment sets. The editor for this should just be a screen that lets you select equipment pieces, and set bonuses that occur whenever a number of items are equipped at once. Not sure about using fully-blown modifiers, it may be better to have items know set info in their modifiers, so you can make a piece of equipment do something extra if it's part of the complete set.
+
+## Inventory Uniqueness
+
+Items in inventories should have the option of including various metadata and thus being non-stackable. For example, a potion bottle that's half full, a weapon with a charge level, and maybe even food that can rot after a period of time.
+
+## Crafting
+
+A system should exist for crafting items - any type of item really, though there may be different schools of crafting for different types (alchemy, blacksmithing, etc.) When setting up a crafting recipe, admins would select a target item, the required components, and the skill level necessary to craft it. NPCs/shops may already have a higher skill level and can craft for you, at a price. However, in the long run it may be cheaper to get the tools required for crafting and build up your own skill levels through practice. Item affixes may also play a role here, so higher skill levels can result in good bonuses attached to crafted items.
+
+## Inventory Limits
+
+In the old ARPG, party inventories were limited by the number of characters times 5. So a 4 character party could hold 20 items, 3 characters could hold 15, etc. In Maroon, I would like to organize it a bit deeper - each character can hold 5 items, and the party has its own inventory of 20 or so items no matter the number of characters. When in battle, characters can only use items they have in their own personal inventory. Out of battle they can exchange with the party inventory.
+
+## Item Harvesting
+
+In some locations, there will be places to harvest raw items, mainly components used for further crafting purposes. These items will respawn over time, either randomly or a set time period (chance and timeframe adjustable for each harvest point). Being able to spot these harvesting points may depend on having a minimum talent level - a level 1 blacksmith could spot some copper ore and a couple other things, but a level 10 may be able to discover adamantine, mythril, etc. Certain tools may need to be with the party in order to harvest the items - axe, pickaxe, etc. Tools may also end up being leveled, so your starting pick can't harvest high level ores like adamantine; you'll need to craft or purchase a stronger one. Finally, the really good stuff may be in caves or dungeons infested with strong monsters, making it more risky to search.
