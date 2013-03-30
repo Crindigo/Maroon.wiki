@@ -26,6 +26,8 @@ There should be several more slots than what existed in the ARPG. Based off of g
 
 Some slots may be unavailable to certain races, if not right away then in future versions. When setting equip locations for items/item types, in addition to a list of checkboxes saying where it can be equipped, have another checkbox saying it takes *all* of the selected slots. Alternatively have a separate list of checkboxes for the slots it takes up, so you can still restrict where the user can equip it (so full body armor can only be selected for the torso instead of in the waist or legs slots).
 
+Idea for multi-wield: always allow it, but when setting up item types have an option for toggling an off-hand penalty. Then there can be a passive skill that ignores the penalty. This way you can still equip a non-weapon in your off-hand and not be affected, but to equip two weapons at max effectiveness you'll need a skill.
+
 ## Inventory Uniqueness
 
 Items in inventories should have the option of including various metadata and thus being non-stackable. For example, a potion bottle that's half full, a weapon with a charge level, and maybe even food that can rot after a period of time.
