@@ -8,6 +8,24 @@ One issue that Sean kept bringing up was randomized items, or at least random pr
 
 Another thing is having equipment sets. The editor for this should just be a screen that lets you select equipment pieces, and set bonuses that occur whenever a number of items are equipped at once. Not sure about using fully-blown modifiers, it may be better to have items know set info in their modifiers, so you can make a piece of equipment do something extra if it's part of the complete set.
 
+## Equipment Slots
+
+There should be several more slots than what existed in the ARPG. Based off of games like Diablo or other roguelikes, the slots may include:
+* Head (helmet/bandana)
+* Neck (necklace/amulet)
+* Shoulders (cape/spaulder)
+* Primary Hand (weapon/shield)
+* Off Hand (weapon/shield/quiver)
+* Hands (gloves)
+* Wrists (bracer/bracelet)
+* Fingers (ring)
+* Torso (shirt/armor)
+* Waist (belt)
+* Legs (pants)
+* Feet (boots/shoes)
+
+Some slots may be unavailable to certain races, if not right away then in future versions. When setting equip locations for items/item types, in addition to a list of checkboxes saying where it can be equipped, have another checkbox saying it takes *all* of the selected slots. Alternatively have a separate list of checkboxes for the slots it takes up, so you can still restrict where the user can equip it (so full body armor can only be selected for the torso instead of in the waist or legs slots).
+
 ## Inventory Uniqueness
 
 Items in inventories should have the option of including various metadata and thus being non-stackable. For example, a potion bottle that's half full, a weapon with a charge level, and maybe even food that can rot after a period of time.
