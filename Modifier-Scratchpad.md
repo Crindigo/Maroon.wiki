@@ -30,12 +30,12 @@ class HigherHpHigherDamage extends BaseWeaponEffect {
 Possibly (for now, laziness reasons) configure modifiers with Yaml?
 
 ```
-WeaponEffects.HigherHpHigherDamage:
+WeaponEffects_HigherHpHigherDamage:
   maxFactor: 3
 
-WeaponEffects.AddStatusEffect:
+WeaponEffects_AddStatusEffect:
   effectName: Poison
 
-WeaponEffects.AddElement:
+WeaponEffects_AddElement:
   elementName: Fire
 ```
