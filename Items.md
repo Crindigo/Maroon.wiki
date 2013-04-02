@@ -32,6 +32,10 @@ Idea for multi-wield: always allow it, but when setting up item types have an op
 
 Maybe not right away, but jobs should be able to have proficiencies with equipment types, so swordsmen do more with a sword than an axe. The ability to train a character to become more proficient (via exp, paying trainers, however) should also be possible at some point. Was thinking about this while imagining a damage formula different from the old RPG: (str * 2) + (weapon_dmg * proficiency) - def
 
+## Weapon Damage
+
+Rather than weapons all give "attack +10" or something, each weapon will instead have damage ranges for each type of physical/magical element. Weapons can of course still raise stats, but this should be a secondary function. Designing this way should make elemental affix addition much easier to manage. So instead of an affix making the weapon 50% electric, and others adding more elements, then merging them together, it could be done like: Short Sword (20-30 slash), Flaming Short Sword (20-30 slash, 5-10 fire).
+
 ## Inventory Uniqueness
 
 Items in inventories should have the option of including various metadata and thus being non-stackable. For example, a potion bottle that's half full, a weapon with a charge level, and maybe even food that can rot after a period of time.
