@@ -28,6 +28,10 @@ Some slots may be unavailable to certain races, if not right away then in future
 
 Idea for multi-wield: always allow it, but when setting up item types have an option for toggling an off-hand penalty. Then there can be a passive skill that ignores the penalty. This way you can still equip a non-weapon in your off-hand and not be affected, but to equip two weapons at max effectiveness you'll need a skill.
 
+## Weapon Proficiency (others?)
+
+Maybe not right away, but jobs should be able to have proficiencies with equipment types, so swordsmen do more with a sword than an axe. The ability to train a character to become more proficient (via exp, paying trainers, however) should also be possible at some point. Was thinking about this while imagining a damage formula different from the old RPG: (str * 2) + (weapon_dmg * proficiency) - def
+
 ## Inventory Uniqueness
 
 Items in inventories should have the option of including various metadata and thus being non-stackable. For example, a potion bottle that's half full, a weapon with a charge level, and maybe even food that can rot after a period of time.
