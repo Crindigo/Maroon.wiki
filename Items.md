@@ -40,6 +40,10 @@ Rather than weapons all give "attack +10" or something, each weapon will instead
 
 Items in inventories should have the option of including various metadata and thus being non-stackable. For example, a potion bottle that's half full, a weapon with a charge level, and maybe even food that can rot after a period of time.
 
+## Liquids
+
+Possibly, to reduce duplication, have a parent Liquid API and the ability to make certain items liquid containers. Will need to think about capacity, and restricting the types of liquid that are storable. For example, wooden buckets couldn't store molten metal from an alloy smeltery.
+
 ## Crafting
 
 A system should exist for crafting items - any type of item really, though there may be different schools of crafting for different types (alchemy, blacksmithing, etc.) When setting up a crafting recipe, admins would select a target item, the required components, and the skill level necessary to craft it. NPCs/shops may already have a higher skill level and can craft for you, at a price. However, in the long run it may be cheaper to get the tools required for crafting and build up your own skill levels through practice. Item affixes may also play a role here, so higher skill levels can result in good bonuses attached to crafted items.
