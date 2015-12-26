@@ -78,3 +78,20 @@ ArmorEffects_AdjustElementalDamage:
   elements: {Fire: -50, Ice: -25}
 
 ```
+
+```php
+<?php
+
+$action->getSource();
+$action->getTargetType();
+$action->getTarget();
+$action->getTargetPosition();
+$area = $action->getTargetArea();
+
+$area->getType();
+$area->getRadius();
+$positions = $area->getPositions();
+foreach ( $positions as $pos ) {
+  echo $pos->getX(), ' ', $pos->getY();
+}
+```
